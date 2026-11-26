@@ -1,6 +1,6 @@
 # How to Scrape IMDb Data: Step-by-Step Guide
 
-[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=how-to-scrape-imdb-github&transaction_id=102f49063ab94276ae8f116d224b67)
+[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -10,9 +10,9 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-Learn how to easily scrape public IMDb data for your projects using Python and Oxylabs [IMDb Scraper API](https://oxylabs.io/products/scraper-api/web/imdb). Get your **1-week free trial** by registering on the [dashboard](https://dashboard.oxylabs.io/en/) and code your way to success.
+Learn how to easily scrape public IMDb data for your projects using Python and Oxylabs [IMDb Scraper API](https://oxylabs.io/products/scraper-api/web/imdb?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877). Get your **1-week free trial** by registering on the [dashboard](https://dashboard.oxylabs.io/en/) and code your way to success.
 
-See the complete [blog post](https://oxylabs.io/blog/how-to-scrape-imdb) for an in-depth tutorial with images.
+See the complete [blog post](https://oxylabs.io/blog/how-to-scrape-imdb?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877) for an in-depth tutorial with images.
 
 - [1. Setting up for scraping IMDb](#1-setting-up-for-scraping-imdb)
   * [Creating a virtual environment](#creating-a-virtual-environment)
@@ -49,7 +49,7 @@ $ pip install requests pandas
 
 ## 2. Overview of IMDb Scraper API
 
-Oxylabs' [IMDb Scraper API](https://oxylabs.io/products/scraper-api/web/imdb) allows you to extract data from many complex websites easily. Claim your **1-week free trial** by registering on the [Oxylabs dashboard](https://dashboard.oxylabs.io/en/) and follow along. Below you can see a basic example that shows how Scraper API works:
+Oxylabs' [IMDb Scraper API](https://oxylabs.io/products/scraper-api/web/imdb?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877) allows you to extract data from many complex websites easily. Claim your **1-week free trial** by registering on the [Oxylabs dashboard](https://dashboard.oxylabs.io/en/) and follow along. Below you can see a basic example that shows how Scraper API works:
 
 ```python
 # scraper_api_demo.py
@@ -114,7 +114,7 @@ print(response.json()['results'][0]['content'])
 Learn more about the Custom Parser feature [here](https://developers.oxylabs.io/products/web-scraper-api/features/custom-parser).
 
 ## 3. Scraping movie info from a list
-Before scraping a page, we need to examine the page structure. See the steps on our [blog post](https://oxylabs.io/blog/how-to-scrape-imdb#3.-scraping-movie-info-from-a-list). We'll target this [IMDb top 250](https://www.imdb.com/chart/top/?ref_=nv_mv_250) listing page:
+Before scraping a page, we need to examine the page structure. See the steps on our [blog post](https://oxylabs.io/blog/how-to-scrape-imdb?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877). We'll target this [IMDb top 250](https://www.imdb.com/chart/top/?ref_=nv_mv_250) listing page:
 ```python
 # dump_payload.py
 import json
@@ -316,7 +316,7 @@ json.dump(data, f, indent=4)
 df = pd.DataFrame(data['results'][0]['content']['reviews'])
 df.to_csv('reviews.csv', index=False)
 ```
-You might also be interested in reading up about scraping other targets such as [YouTube](https://oxylabs.io/blog/how-to-scrape-youtube), [Google News](https://oxylabs.io/blog/how-to-scrape-google-news), or [Netflix](https://oxylabs.io/products/scraper-api/web/netflix).
+You might also be interested in reading up about scraping other targets such as [YouTube](https://oxylabs.io/blog/how-to-scrape-youtube?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877), [Google News](https://oxylabs.io/blog/how-to-scrape-google-news?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877), or [Netflix](https://oxylabs.io/products/scraper-api/web/netflix?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877).
 
 
 
