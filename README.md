@@ -114,7 +114,7 @@ print(response.json()['results'][0]['content'])
 Learn more about the Custom Parser feature [here](https://developers.oxylabs.io/products/web-scraper-api/features/custom-parser?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877).
 
 ## 3. Scraping movie info from a list
-Before scraping a page, we need to examine the page structure. See the steps on our [blog post](https://oxylabs.io/blog/how-to-scrape-imdb?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877). We'll target this [IMDb top 250](https://www.imdb.com/chart/top/?ref_=nv_mv_250) listing page:
+Before scraping a page, we need to examine the page structure. See the steps on our [blog post](https://oxylabs.io/blog/how-to-scrape-imdb?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877#3.-scraping-movie-info-from-a-list). We'll target this [IMDb top 250](https://www.imdb.com/chart/top/?ref_=nv_mv_250) listing page:
 ```python
 # dump_payload.py
 import json
