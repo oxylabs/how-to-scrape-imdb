@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-Learn how to easily scrape public IMDb data for your projects using Python and Oxylabs [IMDb Scraper API](https://oxylabs.io/products/scraper-api/web/imdb?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877). Get your **1-week free trial** by registering on the [dashboard](https://dashboard.oxylabs.io/en/) and code your way to success.
+Learn how to easily scrape public IMDb data for your projects using Python and Oxylabs [IMDb Scraper API](https://oxylabs.io/products/scraper-api/web/imdb?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877). Register on the [dashboard](https://dashboard.oxylabs.io/en/) and code your way to success. To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 See the complete [blog post](https://oxylabs.io/blog/how-to-scrape-imdb?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877) for an in-depth tutorial with images.
 
@@ -49,7 +49,7 @@ $ pip install requests pandas
 
 ## 2. Overview of IMDb Scraper API
 
-Oxylabs' [IMDb Scraper API](https://oxylabs.io/products/scraper-api/web/imdb?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877) allows you to extract data from many complex websites easily. Claim your **1-week free trial** by registering on the [Oxylabs dashboard](https://dashboard.oxylabs.io/en/) and follow along. Below you can see a basic example that shows how Scraper API works:
+Oxylabs' [IMDb Scraper API](https://oxylabs.io/products/scraper-api/web/imdb?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877) allows you to extract data from many complex websites easily. Register on the [Oxylabs dashboard](https://dashboard.oxylabs.io/en/) and follow along. Below you can see a basic example that shows how Scraper API works:
 
 ```python
 # scraper_api_demo.py
