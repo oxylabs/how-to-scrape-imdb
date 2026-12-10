@@ -23,6 +23,24 @@ See the complete [blog post](https://oxylabs.io/blog/how-to-scrape-imdb?utm_sour
 - [3. Scraping movie info from a list](#3-scraping-movie-info-from-a-list)
 - [4. Scraping movie reviews](#4-scraping-movie-reviews)
 - [5. Exporting to JSON and CSV](#5-exporting-to-json-and-csv)
+- [What is IMDb scraping?](#what-is-imdb-scraping)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
+- [Contacts](#contacts)
+
+## What is IMDb scraping?
+
+Scraping IMDb means collecting public film and television data — titles, ratings, cast, release
+years and review text — into structured records you can query, rather than reading one page at a
+time.
+
+IMDb is well structured, which makes parsing easy, and heavily trafficked, which makes repeated
+automated requests get challenged quickly. This tutorial builds the parser step by step and runs it
+through an API that handles access, then exports to JSON and CSV.
+
+> **About this guide:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. It is kept for customers who already use Web Scraper API. If you are new to Oxylabs, use [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877) instead.
 
 ## 1. Setting up for scraping IMDb
 As you’ll be writing a Python script, make sure you have [Python](https://www.python.org/downloads/) 3.8 or newer installed on your machine.
@@ -318,6 +336,58 @@ df.to_csv('reviews.csv', index=False)
 ```
 You might also be interested in reading up about scraping other targets such as [YouTube](https://oxylabs.io/blog/how-to-scrape-youtube?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877), [Google News](https://oxylabs.io/blog/how-to-scrape-google-news?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877), or [Netflix](https://oxylabs.io/products/scraper-api/web/netflix?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877).
 
+## Practical use cases
 
+| Use case | What you collect |
+| --- | --- |
+| Rating analysis | Scores and vote counts across a list of titles |
+| Review mining | Review text and ratings for sentiment work |
+| Catalogue building | Titles, years, genres and runtimes as structured rows |
+| Cast and crew graphs | Who worked on what, linked across titles |
+| Release tracking | New titles matching a saved query |
+| Recommendation datasets | Clean numeric fields for model inputs |
 
+## Why choose Oxylabs?
 
+- **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
+- **Built for scale:** the same infrastructure behind millions of daily requests, with a 195+ country proxy pool underneath.
+- **Output you can use:** Markdown, HTML, structured JSON or a screenshot, chosen per request.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+## FAQ
+
+### Is scraping IMDb legal?
+
+Publicly visible film data is generally collectable, but IMDb's terms apply and review text is
+user-generated. Collect only what you need, and take legal advice for a commercially important
+project.
+
+### Why does a plain requests script fail?
+
+Repeated automated requests are challenged, and some of the page is rendered client-side. A script
+that works once often returns a challenge page afterwards.
+
+### Which fields does this tutorial extract?
+
+Title information, list data and review text, built one step at a time and combined in the export
+section.
+
+### Can I scrape a whole list at once?
+
+Yes — section 3 walks a list page and collects each title in turn.
+
+### How do I export to CSV?
+
+The final section writes both JSON and CSV; the CSV step is a single pandas call.
+
+## Learn more
+
+- [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877)
+- [Pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877)
+- [Integrations and code examples](https://oxylabs.io/resources/integrations?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877)
+- [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877)
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
