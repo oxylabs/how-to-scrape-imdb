@@ -334,7 +334,7 @@ json.dump(data, f, indent=4)
 df = pd.DataFrame(data['results'][0]['content']['reviews'])
 df.to_csv('reviews.csv', index=False)
 ```
-You might also be interested in reading up about scraping other targets such as [YouTube](https://oxylabs.io/blog/how-to-scrape-youtube?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877), [Google News](https://oxylabs.io/blog/how-to-scrape-google-news?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877), or [Netflix](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877).
+You might also be interested in reading up about scraping other targets such as [YouTube](https://oxylabs.io/products/video-data-scraper?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877), [Google News](https://oxylabs.io/blog/how-to-scrape-google-news?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877), or [Netflix](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-imdb&groupid=877).
 
 ## Practical use cases
 
